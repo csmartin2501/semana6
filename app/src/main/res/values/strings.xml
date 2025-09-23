@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">Constanza Sanmartin Luco - Análisis Programación</string>
+    <string name="add">Agregar</string>
+    <string name="edit">Editar</string>
+    <string name="share">Compartir</string>
+    <string name="infracciones_title">Infracciones</string>
+</resources>
